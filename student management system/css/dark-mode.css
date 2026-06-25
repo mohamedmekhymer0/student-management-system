@@ -1,0 +1,34 @@
+
+.dark-mode{
+
+background:#0f172a;
+color:white;
+
+}
+
+.dark-mode .card{
+
+background:#1e293b;
+color:white;
+
+}
+
+.dark-mode .table{
+
+color:white;
+
+}
+
+.dark-mode .form-control{
+
+background:#334155;
+color:white;
+border:none;
+
+}
+
+.dark-mode .sidebar{
+
+background:#020617;
+
+}
